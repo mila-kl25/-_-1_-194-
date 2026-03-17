@@ -1,0 +1,9 @@
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\bin\Debug\СР_№1_Клёнина_Д194П.exe.config
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\bin\Debug\СР_№1_Клёнина_Д194П.exe
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\bin\Debug\СР_№1_Клёнина_Д194П.pdb
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР_№1_Клёнина_Д194П.csprojAssemblyReference.cache
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР__1_Клёнина_Д194П.Form1.resources
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР__1_Клёнина_Д194П.Properties.Resources.resources
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР_№1_Клёнина_Д194П.csproj.GenerateResource.cache
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР_№1_Клёнина_Д194П.exe
+C:\Users\kla\source\repos\СР_№1_Клёнина_Д194П\СР_№1_Клёнина_Д194П\obj\Debug\СР_№1_Клёнина_Д194П.pdb
